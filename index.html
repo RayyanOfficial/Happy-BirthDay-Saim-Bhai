@@ -1,0 +1,596 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Happy Birthday Saim Bhai🎉</title>
+  <style>
+    :root {
+      --bg1: #0f1724;
+      --bg2: #081029;
+      --accent: #ff7ab6;
+      --accent2: #7c5cff;
+      --muted: #bfc7d6;
+
+      --font-base: 1rem; /* 16px */
+      --font-large: clamp(1.8rem, 4vw, 2.875rem);
+      --font-medium: clamp(1rem, 1.8vw, 1.2rem);
+      --radius: 0.75rem;
+      --btn-padding: 0.75rem 1.25rem;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      height: 100%;
+      margin: 0;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      color: #fff;
+      background: linear-gradient(180deg, var(--bg1), var(--bg2));
+      -webkit-font-smoothing: antialiased;
+      font-size: var(--font-base);
+      line-height: 1.4;
+    }
+
+    .wrap {
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 1.5rem;
+    }
+
+    .stage {
+      position: relative;
+      width: min(1100px, 96%);
+      max-width: 1100px;
+      border-radius: 1.125rem;
+      overflow: hidden;
+      padding: 1.75rem;
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.03), rgba(255, 255, 255, 0.015));
+      box-shadow: 0 1.25rem 3.75rem rgba(2, 6, 23, 0.7), inset 0 0.0625rem 0 rgba(255, 255, 255, 0.02);
+    }
+
+    .corner-name {
+      position: absolute;
+      left: 1.375rem;
+      top: 1.125rem;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      font-size: clamp(0.875rem, 1.6vw, 1.25rem);
+      background: linear-gradient(90deg, #fff, #cdd4ff 30%, #7c5cff 60%, #00e1ff);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      text-shadow: 0 0.375rem 1.125rem rgba(124, 92, 255, 0.06);
+      z-index: 40;
+      user-select: none;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr 420px;
+      gap: 1.75rem;
+      align-items: center;
+    }
+
+    @media (max-width: 980px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .left {
+      padding-right: 0.75rem;
+    }
+
+    @media (max-width: 520px) {
+      .left {
+        padding-right: 0;
+      }
+    }
+
+    .greeting {
+      font-size: var(--font-large);
+      line-height: 1.05;
+      margin: 0 0 0.625rem;
+      font-weight: 800;
+      letter-spacing: -0.038em;
+      background: linear-gradient(90deg, #fff, #ffd166 30%, #ff7ab6 60%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      user-select: none;
+    }
+
+    .sub {
+      color: var(--muted);
+      margin: 0.625rem 0 1.125rem;
+      font-size: var(--font-medium);
+    }
+
+    .big-btns {
+      display: flex;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.625rem;
+      padding: var(--btn-padding);
+      border-radius: var(--radius);
+      background: linear-gradient(90deg, var(--accent), var(--accent2));
+      color: #071226;
+      font-weight: 700;
+      font-size: 1rem;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      box-shadow: 0 0.75rem 1.875rem rgba(124, 92, 255, 0.12);
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+      user-select: none;
+      min-width: 120px;
+      justify-content: center;
+      touch-action: manipulation;
+    }
+
+    .btn:hover,
+    .btn:focus-visible {
+      transform: translateY(-0.25rem);
+      box-shadow: 0 1rem 2.5rem rgba(124, 92, 255, 0.3);
+      outline: none;
+    }
+
+    .btn--ghost {
+      background: #071226;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      color: #fff;
+      box-shadow: none;
+    }
+
+    .btn--ghost:hover,
+    .btn--ghost:focus-visible {
+      background: #1a2651;
+      border-color: rgba(255, 255, 255, 0.3);
+      box-shadow: 0 0.5rem 1rem rgba(124, 92, 255, 0.18);
+    }
+
+    @media (max-width: 520px) {
+      .btn {
+        flex: 1 1 100%;
+        min-width: unset;
+      }
+    }
+
+    .info-list {
+      margin-top: 1rem;
+      color: var(--muted);
+      font-size: 0.875rem;
+      user-select: text;
+    }
+
+    .info-list strong {
+      color: #fff;
+    }
+
+    .profile-card {
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.02), transparent);
+      padding: 0.875rem;
+      border-radius: 0.875rem;
+      border: 1px solid rgba(255, 255, 255, 0.03);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.75rem;
+      user-select: none;
+      text-align: center;
+    }
+
+    .profile-photo {
+      width: 260px;
+      height: 260px;
+      border-radius: 0.875rem;
+      object-fit: cover;
+      border: 6px solid rgba(255, 255, 255, 0.03);
+      box-shadow: 0 1.875rem 4.375rem rgba(2, 6, 23, 0.6);
+      transition: transform 0.3s ease;
+    }
+
+    .profile-photo:hover,
+    .profile-photo:focus-visible {
+      outline: none;
+      transform: scale(1.05);
+      box-shadow: 0 2rem 5rem rgba(124, 92, 255, 0.9);
+    }
+
+    @media (max-width: 520px) {
+      .profile-photo {
+        width: 190px;
+        height: 190px;
+      }
+    }
+
+    .name-glow {
+      font-weight: 800;
+      font-size: 1.25rem;
+      background: linear-gradient(90deg, #fff, #ffd166);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      user-select: text;
+    }
+
+    .role {
+      color: var(--muted);
+      font-size: 0.8125rem;
+      user-select: text;
+    }
+
+    .skill-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      justify-content: center;
+      margin-top: 0.375rem;
+      user-select: none;
+    }
+
+    .skill-badges span {
+      background: rgba(255, 255, 255, 0.03);
+      padding: 0.375rem 0.5rem;
+      border-radius: 9999px;
+      font-size: 0.8125rem;
+      color: var(--muted);
+    }
+
+    .balloon {
+      position: absolute;
+      bottom: -10rem;
+      width: 3.5rem;
+      height: 5rem;
+      border-radius: 40% / 50% 50% 30% 30%;
+      opacity: 0.95;
+      transform-origin: center bottom;
+      animation: rise linear infinite;
+      box-shadow: inset 0 -0.375rem 1.125rem rgba(0, 0, 0, 0.12);
+      user-select: none;
+    }
+
+    .balloon::after {
+      content: "";
+      position: absolute;
+      left: 50%;
+      bottom: -1.125rem;
+      width: 0.125rem;
+      height: 1.125rem;
+      background: rgba(255, 255, 255, 0.06);
+      transform: translateX(-50%);
+    }
+
+    .b1 { left: 12%; background: linear-gradient(180deg, #ff7ab6, #ffb1e0); animation-duration: 14s; animation-delay: 0; }
+    .b2 { left: 28%; background: linear-gradient(180deg, #7c5cff, #bda6ff); animation-duration: 16s; animation-delay: 2s; }
+    .b3 { left: 44%; background: linear-gradient(180deg, #00e1ff, #9eeaf0); animation-duration: 15s; animation-delay: 1s; }
+    .b4 { left: 60%; background: linear-gradient(180deg, #ffd166, #ffb96b); animation-duration: 17s; animation-delay: 0.5s; }
+    .b5 { left: 76%; background: linear-gradient(180deg, #ff6b6b, #ffb3b3); animation-duration: 13s; animation-delay: 3s; }
+
+    @keyframes rise {
+      0% { transform: translateY(0) rotate(-6deg); opacity: 0; }
+      8% { opacity: 1; }
+      100% { transform: translateY(-130vh) rotate(8deg); opacity: 0.95; }
+    }
+
+    canvas.confetti {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 60;
+      user-select: none;
+    }
+
+    .cake {
+      font-size: 3rem;
+      transform: translateY(0.25rem);
+      display: inline-block;
+      filter: drop-shadow(0 0.625rem 1.875rem rgba(0, 0, 0, 0.6));
+      animation: pop 1.2s ease-in-out infinite;
+      user-select: none;
+    }
+
+    @keyframes pop {
+      0% { transform: translateY(0.25rem) scale(1); }
+      50% { transform: translateY(0) scale(1.03); }
+      100% { transform: translateY(0.25rem) scale(1); }
+    }
+
+    .message {
+      margin-top: 1.125rem;
+      padding: 0.75rem;
+      border-radius: var(--radius);
+      background: linear-gradient(90deg, rgba(255, 255, 255, 0.02), rgba(255, 255, 255, 0.01));
+      border: 1px solid rgba(255, 255, 255, 0.03);
+      box-shadow: 0 0.5rem 1.875rem rgba(2, 6, 23, 0.5);
+      color: var(--muted);
+      font-size: 0.875rem;
+      line-height: 1.5;
+      user-select: text;
+    }
+
+    .message p {
+      margin: 0;
+    }
+
+    .controls {
+      display: flex;
+      gap: 0.625rem;
+      flex-wrap: wrap;
+      margin-top: 0.875rem;
+    }
+
+    .small-btn {
+      background: transparent;
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      padding: 0.5rem 0.75rem;
+      border-radius: 0.625rem;
+      color: var(--muted);
+      font-size: 0.875rem;
+      cursor: pointer;
+      user-select: none;
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+      min-width: 70px;
+      text-align: center;
+      touch-action: manipulation;
+    }
+
+    .small-btn:hover,
+    .small-btn:focus-visible {
+      background-color: rgba(124, 92, 255, 0.1);
+      border-color: rgba(124, 92, 255, 0.6);
+      outline: none;
+    }
+
+    .small-btn.active {
+      border-color: rgba(124, 92, 255, 0.9);
+      color: #fff;
+    }
+
+    @media (max-width: 980px) {
+      .stage {
+        padding: 1.25rem;
+      }
+      .hero-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 520px) {
+      .stage {
+        padding: 1rem;
+      }
+      .hero-grid {
+        gap: 1.25rem;
+      }
+      .btn {
+        flex: 1 1 100%;
+        min-width: unset;
+      }
+      .greeting {
+        font-size: clamp(1.375rem, 5vw, 2rem);
+      }
+      .sub {
+        font-size: clamp(0.75rem, 3vw, 0.9375rem);
+      }
+      .profile-photo {
+        width: 190px;
+        height: 190px;
+      }
+      .info-list {
+        font-size: 0.75rem;
+      }
+      .message {
+        font-size: 0.8125rem;
+        padding: 0.5rem;
+      }
+      .left {
+        padding-right: 0;
+      }
+      .small-btn {
+        min-width: 50px;
+        padding: 0.4rem 0.5rem;
+        font-size: 0.75rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <main class="stage" role="main" aria-label="Birthday surprise for brother">
+      <canvas class="confetti" id="confettiCanvas" aria-hidden="true"></canvas>
+      <div class="corner-name"></div>
+
+      <div class="balloon b1" aria-hidden="true"></div>
+      <div class="balloon b2" aria-hidden="true"></div>
+      <div class="balloon b3" aria-hidden="true"></div>
+      <div class="balloon b4" aria-hidden="true"></div>
+      <div class="balloon b5" aria-hidden="true"></div>
+
+      <div class="hero-grid">
+        <section class="left">
+          <h1 class="greeting" tabindex="0">Happy Birthday, <span style="background:linear-gradient(90deg,#fff,#ffd166 40%,#ff7ab6);-webkit-background-clip:text;background-clip:text;color:transparent">Saim Bhai!</span></h1>
+          <p class="sub">Wishing you joy, success, and endless smiles. Enjoy your special day 🎉</p>
+          <div class="big-btns" role="group" aria-label="Music and surprise actions">
+            <button id="playBtn" class="btn" type="button"><span id="playIcon" aria-hidden="true">▶</span> Play Song</button>
+            <button id="confettiBtn" class="btn btn--ghost" type="button">Show Confetti</button>
+            <a href="#contact" id="surpriseMsgBtn" class="btn" role="button" tabindex="0">Send a Message</a>
+          </div>
+          <article class="message" id="wishText" tabindex="0">
+            <p>Dear Bhai, may your year ahead be full of amazing projects, happy moments and proud achievements. Keep coding and keep shining ✨</p>
+          </article>
+          <div class="info-list" tabindex="0">
+            <p>From: <strong>Your Brother — Sameer</strong></p>
+            <p>PS: Click <em>Play Song</em> to start the tune. If autoplay is blocked by the browser, press the play button.</p>
+          </div>
+          <nav class="controls" role="region" aria-label="Audio controls">
+            <button id="muteBtn" class="small-btn" type="button">Mute</button>
+            <button id="stopBtn" class="small-btn" type="button">Stop</button>
+            <button id="ytBtn" class="small-btn" type="button">Open on YouTube</button>
+          </nav>
+        </section>
+
+        <aside class="profile-card" aria-label="Photo and birthday wishes">
+          <img src="sameer&saim.jpg" alt="Brother photo" class="profile-photo" id="profilePhoto" tabindex="0" />
+          <div>
+            <div class="name-glow" tabindex="0">This is for you Saim Bhai</div>
+            <div class="role" tabindex="0">Wishing you a fantastic birthday 🎂</div>
+            <div class="skill-badges" aria-hidden="true">
+              <span>🎂 Cake</span>
+              <span>🎈 Balloons</span>
+              <span>🎵 Song</span>
+            </div>
+            <div style="margin-top: 0.625rem">
+              <span class="cake" aria-hidden="true">🎂</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <!-- Replace 'song.mp3' with your actual song file path -->
+      <audio id="bgAudio" src="song.mp3" preload="auto" aria-label="Birthday song audio"></audio>
+    </main>
+  </div>
+
+  <script>
+    (function() {
+      const canvas = document.getElementById('confettiCanvas');
+      const ctx = canvas.getContext('2d');
+      let W = canvas.width = window.innerWidth;
+      let H = canvas.height = window.innerHeight;
+      const particles = [];
+      const colors = ['#ff7ab6','#7c5cff','#ffb96b','#00e1ff','#9eeaf0','#ffd166'];
+      function rand(min, max) { return Math.random() * (max - min) + min; }
+      function makeParticles(count = 120) {
+        for (let i = 0; i < count; i++) {
+          particles.push({
+            x: rand(0, W),
+            y: rand(-H, 0),
+            vx: rand(-1.5, 1.5),
+            vy: rand(2, 6),
+            size: rand(6, 12),
+            color: colors[Math.floor(rand(0, colors.length))],
+            rot: rand(0, 360),
+            speed: rand(0.01, 0.05)
+          });
+        }
+      }
+      function resize() {
+        W = canvas.width = window.innerWidth;
+        H = canvas.height = window.innerHeight;
+      }
+      window.addEventListener('resize', resize);
+      function draw() {
+        ctx.clearRect(0,0,W,H);
+        for (let p of particles) {
+          ctx.save();
+          ctx.translate(p.x, p.y);
+          ctx.rotate(p.rot);
+          ctx.fillStyle = p.color;
+          ctx.fillRect(-p.size/2, -p.size/2, p.size, p.size * 0.6);
+          ctx.restore();
+          p.x += p.vx;
+          p.y += p.vy;
+          p.rot += p.speed;
+          if (p.y > H + 20) { p.y = rand(-H, -20); p.x = rand(0, W); }
+          if (p.x > W + 50) p.x = -50;
+          if (p.x < -50) p.x = W + 50;
+        }
+        requestAnimationFrame(draw);
+      }
+      makeParticles(60);
+      let running = false;
+      function startConfetti() {
+        if (!running) {
+          makeParticles(120);
+          running = true;
+        }
+      }
+      function stopConfetti() {
+        particles.length = 0;
+        makeParticles(40);
+        running = false;
+      }
+      window._cfStart = startConfetti;
+      window._cfStop = stopConfetti;
+      draw();
+    })();
+
+    (function() {
+      const audio = document.getElementById('bgAudio');
+      const playBtn = document.getElementById('playBtn');
+      const confettiBtn = document.getElementById('confettiBtn');
+      const muteBtn = document.getElementById('muteBtn');
+      const stopBtn = document.getElementById('stopBtn');
+      const ytBtn = document.getElementById('ytBtn');
+
+      function tryPlay() {
+        audio.play().then(() => {
+          playBtn.innerHTML = '⏸ Pause Song';
+          playBtn.dataset.playing = 'true';
+        }).catch(() => {
+          playBtn.innerHTML = '▶ Play Song';
+          playBtn.dataset.playing = 'false';
+        });
+      }
+
+      playBtn.addEventListener('click', () => {
+        const playing = playBtn.dataset.playing === 'true';
+        if (!playing) {
+          audio.play().then(() => {
+            playBtn.innerHTML = '⏸ Pause Song';
+            playBtn.dataset.playing = 'true';
+          }).catch(() => {
+            const confirmOpen = confirm('Autoplay blocked or song not found. Open YouTube version?');
+            if (confirmOpen) window.open('https://www.youtube.com/results?search_query=aaj+mere+munne+ki+saalgirah+song', '_blank');
+          });
+        } else {
+          audio.pause();
+          playBtn.innerHTML = '▶ Play Song';
+          playBtn.dataset.playing = 'false';
+        }
+      });
+
+      confettiBtn.addEventListener('click', () => {
+        window._cfStart();
+        setTimeout(() => window._cfStop(), 10000);
+      });
+
+      muteBtn.addEventListener('click', () => {
+        audio.muted = !audio.muted;
+        muteBtn.classList.toggle('active', audio.muted);
+        muteBtn.textContent = audio.muted ? 'Unmute' : 'Mute';
+      });
+
+      stopBtn.addEventListener('click', () => {
+        audio.pause();
+        audio.currentTime = 0;
+        playBtn.innerHTML = '▶ Play Song';
+        playBtn.dataset.playing = 'false';
+      });
+
+      ytBtn.addEventListener('click', () => {
+        window.open('https://www.youtube.com/results?search_query=aaj+mere+munne+ki+saalgirah+song', '_blank');
+      });
+
+      tryPlay();
+    })();
+
+    document.getElementById('surpriseMsgBtn').addEventListener('click', (e) => {
+      e.preventDefault();
+      alert('Demo message: Your special message has been "sent" to Bhai — (demo).');
+    });
+  </script>
+</body>
+</html>
